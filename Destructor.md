@@ -21,9 +21,28 @@ The program defines a class `Demo` with:
    - Create an instance of the `Demo` class.
    - Delete the object using the `del` keyword.
 ## Program
-Add code Here
+
+File: [`Question-2.py`](Question-2.py)
+
+```python
+class Demo:
+    def __init__(self):
+        self.status = "Alive"
+        print("Status:", self.status)
+
+    def __del__(self):
+        print("Demo object is being destroyed")
+
+
+obj = Demo()
+del obj
+```
 
 ## 🧪 Output
 
+![Question-2.py Output](screenshots/Question-2.png)
+
 ## Result
+
+Thus, the Python program demonstrating a class constructor and destructor (`__del__`) was written, executed, and verified.
 
